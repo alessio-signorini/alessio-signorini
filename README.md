@@ -59,11 +59,11 @@
 
 
 ## ✍️ Latest Blog Posts
-- [Converting Time Capsule into a SMB Drive](https://blog.alessiosignorini.com/converting-time-capsule-into-a-smb-drive/) (Nov 21, 2026)
 - [How I Build Software Now](https://blog.alessiosignorini.com/how-i-build-software-now/) (Nov 16, 2026)
 - [Personal Training in the AI Era](https://blog.alessiosignorini.com/personal-training-in-the-ai-era/) (Nov 2, 2026)
 - [AI Budgets and Compensation Packages](https://blog.alessiosignorini.com/ai-budgets-and-compensation-packages/) (Oct 29, 2026)
 - [My Week with Hermes: A Glimpse into the AI Assistant Future](https://blog.alessiosignorini.com/my-week-with-hermes-a-glimpse-into-the-ai-assistant-future/) (Sep 20, 2026)
+- [Rediscovering Lost Knowledge in Legacy Code with LLMs](https://blog.alessiosignorini.com/rediscovering-lost-knowledge-in-legacy-code-with-llms/) (Sep 18, 2026)
 
 ➡️ [More on the blog](https://blog.alessiosignorini.com)
 
