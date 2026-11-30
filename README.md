@@ -15,6 +15,7 @@
 ---
 
 ## 🚀 Projects
+- 🖥️ **[EDIDctl](https://alessiosignorini.com/projects/osx-edid-helper/)** — Keep external monitor recognized on Apple Silicon Macs when macOS (27) fails to read its EDID
 - 🕹️ **[TV Games](https://alessiosignorini.com/projects/tv-games/)** — Family party games for the TV, with phones as controllers. Scan the QR code and play.
 - 🌦️ **[hyperlocal-forecast](https://alessiosignorini.com/projects/hyperlocal-forecast/)** — Hyperlocal, precise, short-range weather forecasts for specific outdoor spots
 - 📸 **[KeeperShot](https://alessiosignorini.com/projects/keeper-shot/)** — Turn a burst of group photos into one where everyone looks great
@@ -50,11 +51,11 @@
 
 
 ## 🔭 Currently Exploring
+- [EDIDctl](https://alessiosignorini.com/projects/osx-edid-helper/) — EDIDctl saves your monitor’s EDID while everything works. When the monitor comes up unrecognized, EDIDctl hands that saved copy to macOS as an EDID override and switches to the native resolution. No restart, no unplugging.
 - [TV Games](https://alessiosignorini.com/projects/tv-games/) — Family party games for the TV, with phones as controllers. Open the site in the TV browser, scan the QR code with your phones, pick a game and play. No app, no accounts.
 - [hyperlocal-forecast](https://alessiosignorini.com/projects/hyperlocal-forecast/) — Hyperlocal, short-range weather forecasts for named outdoor spots. The first spot is East Beach, Santa Barbara, CA (beach volleyball). For the next 1–48 hours it gives calibrated wind (speed, gusts, direction), temperature, dew point, cloud cover, precipitation and fog probability with uncertainty bands, plus an estimated sand temperature and sun glare per court side. It is served as an installable web app at https://weather.signorini.dev/&lt;spot&gt; with a separate “can we play?” screen.
 - [KeeperShot](https://alessiosignorini.com/projects/keeper-shot/) — In almost every group photo someone blinks or looks away. Taking several shots helps, but rarely does a single frame have everyone at their best. KeeperShot fixes that turning a burst of near-identical group photos into one where everyone looks great. Private by design: everything runs in your browser. No uploads, no backend.
 - [mac-cleanup](https://alessiosignorini.com/projects/mac-cleanup/) — mac-cleanup scans 19 areas of my Mac (caches, WhatsApp, Docker, Xcode, editors, Claude, dev toolchains, …), shows what can be freed, and lets you review each area in a checkbox list before anything is deleted. It’s a single bash file and needs nothing beyond what ships with macOS.
-- [Tripbook](https://alessiosignorini.com/projects/tripbook/) — Tripbook is two small pieces and no backend. An editor (an installable web app) saves your trips as JSON files in a private GitHub repo, and GitHub Actions turns that repo into a fast static website. GitHub is the database; Google Maps draws the maps.
 
 
 ## ✍️ Latest Blog Posts
